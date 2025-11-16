@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutas – Empleado</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+     <nav class="nav">
+        <ul class="list">
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-clock list__img"></i>
+                    <a href="perfilcondu.html" class="nav_link">Mi perfil</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-car list__img"></i>
+                    <a href="horariocondu.html" class="nav_link">Mi horario</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="rutascondu.html" class="nav_link">Mis rutas</a>
+                </div>
+            </li>
+
+             <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="asistenciacondu.html" class="nav_link">Mi asistencia</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-circle-xmark list__img"></i>
+                    <a href="index.html" class="nav_link">Cerrar sesión</a>
+                </div>
+            </li>
+
+        </ul>
+    </nav>
+
+    <main>
+        <h1 class="page-title">Mis Rutas Asignadas</h1>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ruta</th>
+                        <th>Horario</th>
+                        <th>Vehículo</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Ruta 12</td>
+                        <td>6:00 AM - 9:00 AM</td>
+                        <td>Bus 45</td>
+                        <td><button class="btn-edit">Ver detalles</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>Ruta 5</td>
+                        <td>2:00 PM - 5:00 PM</td>
+                        <td>Bus 33</td>
+                        <td><button class="btn-edit">Ver detalles</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistencia – Empleado</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <nav class="nav">
+        <ul class="list">
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-clock list__img"></i>
+                    <a href="perfilcondu.html" class="nav_link">Mi perfil</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-car list__img"></i>
+                    <a href="horariocondu.html" class="nav_link">Mi horario</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="rutascondu.html" class="nav_link">Mis rutas</a>
+                </div>
+            </li>
+
+             <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="asistenciacondu.html" class="nav_link">Mi asistencia</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-circle-xmark list__img"></i>
+                    <a href="index.html" class="nav_link">Cerrar sesión</a>
+                </div>
+            </li>
+
+        </ul>
+    </nav>
+
+    <main>
+        <h1 class="page-title">Historial de Asistencia</h1>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Hora entrada</th>
+                        <th>Hora salida</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>15/02/2025</td>
+                        <td>6:05 AM</td>
+                        <td>4:01 PM</td>
+                        <td><span class="estado disponible">Asistió</span></td>
+                    </tr>
+                    <tr>
+                        <td>14/02/2025</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td><span class="estado mantenimiento">Falta</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración - Conductores y Monitores</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra lateral izquierda -->
+    <nav class="nav">
+        <ul class="list">
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-road list__img"></i>
+                    <a href="adminprincipal.html" class="nav_link">Rutas</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-clock list__img"></i>
+                    <a href="adminhorarios.html" class="nav_link">Horarios</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-car list__img"></i>
+                    <a href="adminvehiculos.html" class="nav_link">Vehículos</a>
+                </div>
+            </li>
+
+            <li class="list__item active">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="adminconductores.html" class="nav_link">Conductores y Monitores</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-circle-xmark list__img"></i>
+                    <a href="index.html" class="nav_link">Cerrar sesión</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="main">
+
+        <div class="personal-container">
+
+            <h2>Conductores y Monitores</h2>
+
+            <!-- Barra superior -->
+            <div class="top-bar">
+                <input type="text" id="buscarPersonal" placeholder="Buscar por nombre...">
+
+                <select id="filtroRol">
+                    <option value="Todos">Todos</option>
+                    <option value="Conductor">Conductores</option>
+                    <option value="Monitor">Monitores</option>
+                </select>
+
+                <button id="btnAbrirModal" class="btn-agregar">
+                    <i class="fa-solid fa-plus"></i> Agregar
+                </button>
+            </div>
+
+            <!-- Lista de tarjetas -->
+            <div class="personal-list">
+
+                <div class="personal-card" data-rol="Conductor">
+                    <img src="https://via.placeholder.com/80" alt="foto">
+                    <div class="info">
+                        <h3>Juan Martínez</h3>
+                        <p>ID: 10234567</p>
+                        <span class="badge conductor">Conductor</span>
+                    </div>
+                    <button class="btn-ver">Ver</button>
+                </div>
+
+                <div class="personal-card" data-rol="Monitor">
+                    <img src="https://via.placeholder.com/80" alt="foto">
+                    <div class="info">
+                        <h3>Laura Gómez</h3>
+                        <p>ID: 20456789</p>
+                        <span class="badge monitor">Monitor</span>
+                    </div>
+                    <button class="btn-ver">Ver</button>
+                </div>
+
+                <div class="personal-card" data-rol="Conductor">
+                    <img src="https://via.placeholder.com/80" alt="foto">
+                    <div class="info">
+                        <h3>Carlos Medina</h3>
+                        <p>ID: 30422334</p>
+                        <span class="badge conductor">Conductor</span>
+                    </div>
+                    <button class="btn-ver">Ver</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Modal agregar (prototipo) -->
+    <div id="modalAgregar" class="modal oculto">
+        <div class="modal-content">
+            <h3>Agregar Personal</h3>
+
+            <label>Nombre:</label>
+            <input type="text" placeholder="Nombre completo">
+
+            <label>ID:</label>
+            <input type="text" placeholder="Número de documento">
+
+            <label>Rol:</label>
+            <select>
+                <option value="Conductor">Conductor</option>
+                <option value="Monitor">Monitor</option>
+            </select>
+
+            <div class="modal-buttons">
+                <button id="btnCerrarModal" class="btn-cancelar">Cancelar</button>
+                <button class="btn-guardar">Guardar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

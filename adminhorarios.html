@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador Horarios</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="nav">
+        <ul class="list">
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-road list__img"></i>
+                    <a href="adminprincipal.html" class="nav_link">Rutas</a>
+                </div>
+            </li>
+
+            <li class="list__item active">
+                <div class="list__button">
+                    <i class="fa-solid fa-clock list__img"></i>
+                    <a href="adminhorarios.html" class="nav_link">Horarios</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-car list__img"></i>
+                    <a href="adminvehiculos.html" class="nav_link">Vehículos</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="adminconductores.html" class="nav_link">Conductores y Monitores</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-circle-xmark list__img"></i>
+                    <a href="index.html" class="nav_link">Cerrar sesión</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+
+    <!-- ===================================================
+                    CONTENIDO PRINCIPAL
+    ==================================================== -->
+    <main>
+
+        <div class="horarios-container">
+            <h2>Horarios</h2>
+
+            <div class="calendario-wrapper">
+
+                <!-- Botones de semana -->
+                <div class="nav-buttons">
+                    <button id="prevWeek" class="nav-btn">&#9664;</button>
+                    <button id="nextWeek" class="nav-btn">&#9654;</button>
+                </div>
+
+                <!-- Días -->
+                <div class="dias">
+
+                    <!-- LUNES -->
+                    <div class="dia" data-dia="Lun">
+                        <h3>Lun</h3>
+                        <div class="agenda">
+                            <div class="tarjeta">
+                                <strong>Ruta 12</strong> — 6:00 AM<br>
+                                Vehículo: Van 45<br>
+                                Conductor: Carlos Gómez<br>
+                                Monitor: Ana Ruiz
+                            </div>
+
+                            <div class="tarjeta">
+                                <strong>Ruta 7</strong> — 1:00 PM<br>
+                                Vehículo: Bus 09<br>
+                                Conductor: Mario Torres<br>
+                                Monitor: —
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MARTES -->
+                    <div class="dia" data-dia="Mar">
+                        <h3>Mar</h3>
+                        <div class="agenda">
+                            <div class="tarjeta">
+                                <strong>Ruta 8</strong> — 6:45 AM<br>
+                                Conductor: Juan Torres<br>
+                                Monitor: Sofía Pérez
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MIÉRCOLES -->
+                    <div class="dia" data-dia="Mié">
+                        <h3>Mié</h3>
+                        <div class="agenda">
+                            <div class="tarjeta">
+                                <strong>Ruta 12</strong> — 6:30 AM<br>
+                                Conductor: Ana López<br>
+                                Monitor: Carlos Ruiz
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- JUEVES -->
+                    <div class="dia" data-dia="Jue">
+                        <h3>Jue</h3>
+                        <div class="agenda">
+                            <div class="tarjeta">
+                                <strong>Ruta 5</strong> — 7:00 AM<br>
+                                Conductor: Esteban Ríos<br>
+                                Monitor: Marta Silva
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VIERNES -->
+                    <div class="dia" data-dia="Vie">
+                        <h3>Vie</h3>
+                        <div class="agenda">
+                            <div class="tarjeta">
+                                <strong>Ruta 3</strong> — 7:10 AM<br>
+                                Conductor: Mario Díaz<br>
+                                Monitor: Laura Bernal
+                            </div>
+
+                            <div class="tarjeta">
+                                <strong>Ruta 6</strong> — 8:00 AM<br>
+                                Conductor: Kevin Morales<br>
+                                Monitor: Andrea Ramírez
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SÁBADO -->
+                    <div class="dia" data-dia="Sáb">
+                        <h3>Sáb</h3>
+                        <div class="agenda">
+                            <div class="tarjeta">
+                                <strong>Ruta 4</strong> — 9:00 AM<br>
+                                Conductor: Daniel Ruiz<br>
+                                Monitor: Sonia Londoño
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DOMINGO -->
+                    <div class="dia" data-dia="Dom">
+                        <h3>Dom</h3>
+                        <div class="agenda">
+                            <div class="tarjeta">
+                                <strong>Ruta 10</strong> — 8:30 AM<br>
+                                Conductor: Luis Ortega<br>
+                                Monitor: Lina Franco
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

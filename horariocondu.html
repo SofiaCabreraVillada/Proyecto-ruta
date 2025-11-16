@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario del Empleado</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+ <!-- ========== MENÚ LATERAL ========== -->
+    <nav class="nav">
+        <ul class="list">
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-clock list__img"></i>
+                    <a href="perfilcondu.html" class="nav_link">Mi perfil</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-car list__img"></i>
+                    <a href="horariocondu.html" class="nav_link">Mi horario</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="rutascondu.html" class="nav_link">Mis rutas</a>
+                </div>
+            </li>
+
+             <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="asistenciacondu.html" class="nav_link">Mi asistencia</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-circle-xmark list__img"></i>
+                    <a href="index.html" class="nav_link">Cerrar sesión</a>
+                </div>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- ===== CONTENIDO PRINCIPAL ===== -->
+    <main class="main">
+        <h1 class="page-title">Mi horario</h1>
+
+        <!-- Calendario -->
+        <div class="card">
+            <h2 style="font-size:20px; margin-bottom:15px;">Calendario – Marzo 2025</h2>
+
+            <div class="calendar-grid">
+                <div class="day">1</div>
+                <div class="day shift">2</div>
+                <div class="day">3</div>
+                <div class="day">4</div>
+                <div class="day shift">5</div>
+                <div class="day">6</div>
+                <div class="day today">7</div>
+
+                <div class="day">8</div>
+                <div class="day shift">9</div>
+                <div class="day">10</div>
+                <div class="day shift">11</div>
+                <div class="day">12</div>
+                <div class="day shift">13</div>
+                <div class="day">14</div>
+            </div>
+        </div>
+
+        <!-- Tabla Turnos -->
+        <div class="table-container">
+            <h2 style="font-size:20px; margin-bottom:15px;">Turnos de esta semana</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Día</th>
+                        <th>Hora de entrada</th>
+                        <th>Hora de salida</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>07/03/2025</td>
+                        <td>Viernes</td>
+                        <td>6:00 AM</td>
+                        <td>2:00 PM</td>
+                        <td><span class="estado activo">Activo</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>08/03/2025</td>
+                        <td>Sábado</td>
+                        <td>7:00 AM</td>
+                        <td>1:00 PM</td>
+                        <td><span class="estado activo">Activo</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>09/03/2025</td>
+                        <td>Domingo</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td><span class="estado inactivo">Libre</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <br>
+
+            <button class="btn-descargar">Descargar PDF</button>
+        </div>
+    </main>
+
+</body>
+</html>

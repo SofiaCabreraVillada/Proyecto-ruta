@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador - Vehículos</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra lateral izquierda -->
+    <nav class="nav">
+        <ul class="list">
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-road list__img"></i>
+                    <a href="adminprincipal.html" class="nav_link">Rutas</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-clock list__img"></i>
+                    <a href="adminhorarios.html" class="nav_link">Horarios</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button active">
+                    <i class="fa-solid fa-car list__img"></i>
+                    <a href="adminvehiculos.html" class="nav_link">Vehículos</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-user list__img"></i>
+                    <a href="adminconductores.html" class="nav_link">Conductores y Monitores</a>
+                </div>
+            </li>
+
+            <li class="list__item">
+                <div class="list__button">
+                    <i class="fa-solid fa-circle-xmark list__img"></i>
+                    <a href="index.html" class="nav_link">Cerrar sesión</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main">
+
+        <div class="vehiculos-container">
+            <h2>Gestión de Vehículos</h2>
+
+            <button class="btn-add" id="btnAddVehiculo">+ Agregar Vehículo</button>
+
+            <div class="vehiculos-grid">
+
+                <!-- Vehículo 1 -->
+                <div class="vehiculo-card">
+                    <img src="imagenes/nissan.webp" alt="Vehículo">
+                    <h3>ABC-123</h3>
+                    <p><strong>Modelo:</strong> Nissan NV350</p>
+                    <p><strong>Capacidad:</strong> 15 pasajeros</p>
+                    <span class="estado disponible">Disponible</span>
+
+                    <div class="acciones">
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </div>
+                </div>
+
+                <!-- Vehículo 2 -->
+                <div class="vehiculo-card">
+                    <img src="imagenes/chevrolet.png" alt="Vehículo">
+                    <h3>JKL-452</h3>
+                    <p><strong>Modelo:</strong> Chevrolet N300</p>
+                    <p><strong>Capacidad:</strong> 12 pasajeros</p>
+                    <span class="estado mantenimiento">En mantenimiento</span>
+
+                    <div class="acciones">
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </div>
+                </div>
+
+                <!-- Vehículo 3 -->
+                <div class="vehiculo-card">
+                    <img src="imagenes/marcopolo.png" alt="Vehículo">
+                    <h3>XYZ-908</h3>
+                    <p><strong>Modelo:</strong> Marcopolo Senior Smart</p>
+                    <p><strong>Capacidad:</strong> 30 pasajeros</p>
+                    <span class="estado ocupado">Ocupado</span>
+
+                    <div class="acciones">
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- MODAL PARA REGISTRAR VEHÍCULO -->
+    <div id="modalVehiculo" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeVehiculo">&times;</span>
+            <h2>Registrar Vehículo</h2>
+
+            <form id="formVehiculo">
+
+                <label>Placa:</label>
+                <input type="text" id="vehiculoPlaca" placeholder="ABC-123">
+
+                <label>Modelo:</label>
+                <input type="text" id="vehiculoModelo" placeholder="Toyota Hiace">
+
+                <label>Capacidad:</label>
+                <input type="number" id="vehiculoCapacidad" placeholder="Número de pasajeros">
+
+                <label>Estado:</label>
+                <select id="vehiculoEstado">
+                    <option value="Disponible">Disponible</option>
+                    <option value="Ocupado">Ocupado</option>
+                    <option value="Mantenimiento">En mantenimiento</option>
+                </select>
+
+                <label>Foto del Vehículo:</label>
+                <input type="file" id="vehiculoImagen">
+
+                <button type="button" class="btn-save">Guardar</button>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

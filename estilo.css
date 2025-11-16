@@ -1,0 +1,510 @@
+/* =========================
+   ESTILOS UNIFICADOS (ADMIN + EMPLEADO)
+   Poppins por defecto, sidebar admin y vistas empleado
+   Pegar entero en estilo.css
+   ========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body / tipografía ===== */
+body{
+    background: #EAEBEF;
+    font-family: 'Poppins', sans-serif;
+    color: #303440;
+}
+
+/* =========================
+   BARRA LATERAL (ADMIN) / SIDEBAR (EMPLEADO)
+   Usan mismo look para consistencia
+   ========================= */
+.nav, .sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: #ffffff;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    z-index: 50;
+    padding-top: 20px;
+}
+
+/* estructura de lista lateral (admin original) */
+.list{
+    width: 100%;
+    height: 100%;
+    padding-top: 20px;
+}
+
+.list__item{
+    list-style: none;
+    width: 100%;
+}
+
+.list__button{
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.list__button:hover{
+    background: #96ec74;
+}
+
+.list__item.active .list__button{
+    background: #96ec74;
+}
+
+.list__img{
+    margin-right: 15px;
+    font-size: 20px;
+    color: #303440;
+}
+
+.nav_link{
+    color: #303440;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* simple sidebar link style for employee pages that use <aside class="sidebar"> */
+.sidebar h2{
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #303440;
+}
+
+.sidebar .menu,
+.sidebar .menu a {
+    width: 100%;
+}
+
+.sidebar .menu {
+    padding-left: 0;
+}
+
+.sidebar .menu li {
+    list-style: none;
+}
+
+.sidebar .menu a {
+    display: block;
+    padding: 12px 20px;
+    color: #303440;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background .2s;
+    border-radius: 8px;
+}
+
+.sidebar .menu a:hover,
+.sidebar .menu a.active {
+    background: #96ec74;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+   (compartido por admin y empleado)
+   ========================= */
+main, .main {
+    margin-left: 260px; /* deja espacio para la sidebar */
+    padding: 30px;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: transparent;
+}
+
+.main .page-title, main h1, .horarios-container h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+    color: #303440;
+}
+
+/* utilidad para cajas blancas con sombra (cards) */
+.card, .table-container, .calendario-wrapper {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+/* =========================
+    BOTONES / TABLAS GENERALES
+   ========================= */
+.btn-add, .btn-descargar, .btn-modal, .btn-guardar {
+    background: #4CAF50;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-add:hover, .btn-descargar:hover, .btn-modal:hover, .btn-guardar:hover {
+    background: #3a8c3f;
+}
+
+.table-rutas, .table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-rutas th, .table-container th {
+    background: #F0F2F5;
+    padding: 14px;
+    text-align: left;
+}
+
+.table-rutas td, .table-container td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* botones pequeños */
+.btn-edit {
+    background: #2196F3;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-delete {
+    background: #F44336;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* =========================
+   CALENDARIO / HORARIOS
+   ========================= */
+.calendario-wrapper, .calendar-container {
+    width: 100%;
+    background: white;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* controles de mes/semana */
+.calendar-header, .nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.nav-buttons { justify-content: center; }
+
+.nav-btn, .calendar-header button {
+    background: #dedede;
+    border: none;
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.nav-btn:hover, .calendar-header button:hover {
+    background: #c7c7c7;
+}
+
+/* grid de días */
+.calendar-grid, .dias {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+}
+
+.day-name {
+    font-weight: 700;
+    text-align: center;
+    padding: 10px 0;
+    background: #efefef;
+    border-radius: 8px;
+}
+
+.day, .dia {
+    background: #f8f8f9;
+    padding: 12px;
+    min-height: 90px;
+    border-radius: 10px;
+    border: 1px solid #e1e1e1;
+    transition: background .18s, transform .12s;
+    cursor: pointer;
+}
+
+.day:hover, .dia:hover {
+    background: #eef3ff;
+    transform: translateY(-2px);
+}
+
+.day strong, .dia h3 {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* tarjetas de evento */
+.tarjeta, .event, .item-horario {
+    background: #23db3c;
+    color: #fff;
+    padding: 6px 8px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    text-align: left;
+}
+
+/* variante azul para eventos de empleado (más neutro) */
+.event-blue {
+    background: #1e90ff;
+}
+
+/* =========================
+   MODALES GENERALES
+   ========================= */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 18px;
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+.modal-content input, .modal-content select, .modal-content textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d0d0d0;
+    margin-top: 8px;
+}
+
+.close {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* botones dentro de modal */
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+/* =========================
+   VEHÍCULOS (cards)
+   ========================= */
+.vehiculos-container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.vehiculos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.vehiculo-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.vehiculo-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.vehiculo-card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.vehiculo-card p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* estado etiqueta */
+.estado {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.estado.disponible { background: #4CAF50; }
+.estado.ocupado { background: #FF9800; }
+.estado.mantenimiento { background: #F44336; }
+
+/* acciones de tarjeta */
+.acciones {
+    margin-top: 12px;
+    display:flex;
+    justify-content:center;
+    gap: 8px;
+}
+
+/* =========================
+   PERSONAL (conductores/monitores)
+   ========================= */
+.personal-container {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.top-bar {
+    display:flex;
+    gap: 12px;
+    align-items:center;
+    margin-bottom: 14px;
+}
+
+.top-bar input, .top-bar select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #dcdcdc;
+    font-size: 14px;
+}
+
+.personal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.personal-card {
+    display:flex;
+    align-items:center;
+    gap: 14px;
+    background: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+}
+
+.personal-card img {
+    width:64px;
+    height:64px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.personal-card .info h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.badge {
+    padding: 6px 10px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.badge.conductor { background: #007bff; }
+.badge.monitor { background: #28a745; }
+
+.btn-ver {
+    margin-left: auto;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #444;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* =========================
+   VISTA HORARIO EMPLEADO (ADAPTADA al look admin)
+   Puedes usar las clases .calendar-container, .calendar-grid, .day, etc.
+   ========================= */
+
+/* pequeña diferencia: layout de título y subtítulo */
+.titulo {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+.subtitulo {
+    color: #666;
+    margin-bottom: 16px;
+}
+
+/* tabla de turnos similar a .table-container */
+.table-container {
+    padding: 18px;
+}
+
+/* estado de turno */
+.estado.activo { background: #4CAF50; }
+.estado.libre { background: #9e9e9e; }
+
+/* botón descarga en estilo admin */
+.btn-descargar {
+    margin-top: 10px;
+}
+
+/* =========================
+   RESPONSIVE BASICO
+   ========================= */
+@media (max-width: 1000px) {
+    .vehiculos-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+    main, .main { padding: 18px; margin-left: 0; }
+    .nav, .sidebar { position: relative; width: 100%; height: auto; }
+    .sidebar { display: flex; gap: 10px; padding: 12px; overflow-x: auto; }
+}
+
+/* =========================
+   FIN DEL CSS
+   ========================= */
